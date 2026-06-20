@@ -1,0 +1,29 @@
+.compteur {
+  text-align: center;
+}
+
+.compteur p {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.compteur button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.compteur button:hover {
+  background-color: #2980b9;
+}
+
+.compteur button:active {
+  transform: scale(0.98);
+}

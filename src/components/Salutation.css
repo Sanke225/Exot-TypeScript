@@ -1,0 +1,8 @@
+.salutation {
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #ecf0f1;
+  border-left: 4px solid #3498db;
+  font-size: 1.1em;
+  color: #2c3e50;
+}
